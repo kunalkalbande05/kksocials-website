@@ -7,8 +7,8 @@ import Logo from '@/components/Logo'
 import DarkModeToggle from '@/components/DarkModeToggle'
 
 export const metadata: Metadata = {
-  title: 'KK Socials | Premium Social Media Strategy',
-  description: 'Strategic social media solutions for creators and businesses. Grow with high-converting content.',
+  title: 'KK Socials | Social Media Agency',
+  description: '"KK Socials delivers premium social media strategy, content, and growth systems for ambitious brands and creators.',
 }
 
 export default function RootLayout({
