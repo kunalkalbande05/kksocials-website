@@ -123,7 +123,9 @@ export default function RootLayout({
             </div>
             
             <div className="border-t border-white/5 pt-8 text-center text-gray-400 text-sm">
-              <p>© {new Date().getFullYear()} KK Socials. All rights reserved.</p>
+              <p suppressHydrationWarning>
+                © {new Date().getFullYear()} KK Socials. All rights reserved.
+              </p>
             </div>
           </div>
         </footer>
