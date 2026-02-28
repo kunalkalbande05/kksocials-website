@@ -33,6 +33,7 @@ export default function RootLayout({
         {/* Meta tags for performance */}
         <meta name="theme-color" content="#000000" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+        <meta name="google-site-verification" content="aAOQGLxuy1MM2SuRKzrOqdCmIV7E8p232CY-EXcna24" />
       </head>
       
       <body className="transition-colors duration-300" style={{ backgroundColor: 'var(--background)' }}>
