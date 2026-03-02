@@ -5,6 +5,7 @@ import MobileMenu from '@/components/MobileMenu'
 import AnimatedBackground from '@/components/AnimatedBackground'
 import Logo from '@/components/Logo'
 import DarkModeToggle from '@/components/DarkModeToggle'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 
 export const metadata: Metadata = {
   title: 'KK Socials | Social Media Agency',
@@ -130,6 +131,7 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
+        <SpeedInsights />
       </body>
     </html>
   )
