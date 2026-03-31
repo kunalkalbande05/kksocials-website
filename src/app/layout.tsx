@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import Link from 'next/link'
+import { Analytics } from '@vercel/analytics/next'
 import MobileMenu from '@/components/MobileMenu'
 import AnimatedBackground from '@/components/AnimatedBackground'
 import Logo from '@/components/Logo'
@@ -79,6 +80,9 @@ export default function RootLayout({
             {children}
           </div>
         </main>
+        
+        {/* Vercel Web Analytics */}
+        <Analytics />
         
         {/* Premium Footer */}
         <footer className="border-t border-white/5 py-12 px-4 bg-navy/30 relative z-10">
